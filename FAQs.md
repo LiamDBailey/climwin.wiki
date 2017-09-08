@@ -5,7 +5,7 @@ Below we provide a list of the questions most common among *climwin* users. This
 ## Q: Can I run *climwin* with X data?
 
 ### A:
-*climwin* is designed to run with a variety of data structures and model functions available in R. Currently, we support both general and generalised linear models (e.g., gaussian, poisson, binomial) and functionality for mixed effects models through the *lme4* package (**NOTE:** *nlme* is currently unsupported). Users can also employ proportional hazard models using the *coxph* function from the *survival* package.
+*climwin* is designed to run with a variety of data structures and model functions available in R. Currently, we support both general and generalised linear models (e.g., gaussian, poisson, binomial) and functionality for mixed effects models through both the *lme4* and *nlme* packages. Users can also employ proportional hazard models using the *coxph* function from the *survival* package.
 
 ## Q: Should I use the metric "C" or "AIC" for calculating p-values?
 
