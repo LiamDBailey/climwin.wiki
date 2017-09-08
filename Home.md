@@ -18,7 +18,7 @@ and
 
 If you haven’t done so already, install *climwin* for R! The current stable version of *climwin* is available for download from [CRAN](https://cran.r-project.org/web/packages/climwin/index.html). *climwin* is an ongoing project and will be constantly updated. For the newest version of the package you can download the current github version.
 
-See here for a detailed guide to downloading and installing the package.
+See our ["Getting started"](https://github.com/LiamDBailey/climwin/wiki/Getting-started) page for a detailed guide to downloading and installing the package.
 
 ### *climwin* workflow
 
