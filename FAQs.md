@@ -1,4 +1,4 @@
-#Frequently Asked Questions
+# Frequently Asked Questions
 
 Below we provide a list of the questions most common among *climwin* users. This list is by no means exhaustive. For any further questions you might have please visit our [forum](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/climwin-r-group) and ask the *climwin* community.
 
