@@ -22,7 +22,7 @@ See our ["Getting started"](https://github.com/LiamDBailey/climwin/wiki/Getting-
 
 ### *climwin* workflow
 
-Our paper in Methods in Ecology and Evolution outlines a step-by-step workflow for approaching climate window analyses with *climwin*. We strongly recommend that users adhere to this workflow to avoid confusion and potential misidentification of false positive climate signals.
+Our paper in [Methods in Ecology and Evolution](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12590/full) outlines a step-by-step workflow for approaching climate window analyses with *climwin*. We strongly recommend that users adhere to this workflow to avoid confusion and potential misidentification of false positive climate signals.
 
 ### Troubleshooting
 
